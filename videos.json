@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T07:15:58.444Z",
-  "total": 45,
+  "updatedAt": "2026-12-30T17:09:33.011Z",
+  "total": 57,
   "videos": [
     {
       "id": "96RnlGn6fhE",
@@ -360,6 +360,102 @@
       "channel": "Summerixx",
       "category": "Tapping",
       "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "TGy-JCxTvRw",
+      "title": "【初心者ASMR】🔰ゴリゴリ耳かきで寝落ち確定😴｜Intense Ear Cleaning │no voice",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "Viw0pmklMBk",
+      "title": "【素人ASMR】ゾワゾワ系│初めての耳かきも👂😴Ear Massage (No Talking)",
+      "channel": "momone │ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "evcb9LUz5tY",
+      "title": "【睡眠用】もちふわスライム",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "ennUR7UQcNk",
+      "title": "【ASMR】寝れないあなたに😴 Oil Ear Massage (No Talking）",
+      "channel": "momone │ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "GOpRyjkCTsI",
+      "title": "【初投稿】耳のマッサージ屋さん🔰",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "kg75fHD6F-s",
+      "title": "【ASMR】眠れるオノマトペ&マウスサウンド😴│ Onomatopoeia",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "C8M4Y1c-lx0",
+      "title": "【ASMR】眠らせるオノマトペ＆ハンドムーブメント｜Japanese Trigger Words & Hand Movements",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "ZQBON1ZJuKk",
+      "title": "【ASMR】サンタ2人に耳かきされるクリスマス🎄囁き雑談｜初コラボ🎅",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "-M5akhNPHPc",
+      "title": "【ASMR】鼓膜がゾクゾクする11種類の音｜耳かき・耳マッサージ・水音｜11 Intense Tingles",
+      "channel": "momone │ASMR",
+      "category": "Sleep",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "uDrAiuMobP8",
+      "title": "【ASMR】音が良さそうなものを片っ端から食べてみた🍇｜咀嚼音 Eating Sounds",
+      "channel": "momone │ASMR",
+      "category": "Eating",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "jklYtDA-GCc",
+      "title": "【ASMR】💤眠れるオノマトペと雑なハンドムーブ🖐️│onomatopoeia",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "DZ66aYbaCao",
+      "title": "【作業用ASMR】一緒に集中しよ？📚 タイピングと本をめくる音｜Study With Me・Typing & Page Turning Sounds",
+      "channel": "momone │ASMR",
+      "category": "Tapping",
+      "lang": "jp",
       "duration": "medium"
     }
   ]
