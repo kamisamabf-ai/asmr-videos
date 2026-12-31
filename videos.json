@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T05:08:26.380Z",
-  "total": 443,
+  "updatedAt": "2026-12-31T06:14:14.425Z",
+  "total": 539,
   "videos": [
     {
       "id": "96RnlGn6fhE",
@@ -3543,6 +3543,774 @@
       "title": "ASMR A Cozy Escape into Dreamland 🌙",
       "channel": "Jazz Meow ASMR",
       "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "xHp7GBr8H4w",
+      "title": "ASMR | Taiga Aisaka Cosplay 💤 Fluffy Puff, Wood Blocks & Oil Massage (No Talking)｜逢坂大河 寝落ち",
+      "channel": "Velvet Butterfly ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "iwaqbb9Dh68",
+      "title": "ASMR | Oneesan Ear Cleaning & Rubbing 💤 Feather, Lace & Towel 🎀 お姉さん 寝落ち (No Talking)",
+      "channel": "Velvet Butterfly ASMR",
+      "category": "Eating",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "4SqP8p2sxy8",
+      "title": "ASMR | Oneesan Lace Gloves, Ear Blowing & Towel Rubbing 💤 お姉さん 寝落ち (No Talking)",
+      "channel": "Velvet Butterfly ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "UkRvsfA0T1g",
+      "title": "Kurisu Makise Cosplay ASMR 💤 Rubbing, Fluffy & Ear Cupping 🎀 牧瀬紅莉栖 寝落ち (No Talking)",
+      "channel": "Velvet Butterfly ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "u8sM8BBsKNk",
+      "title": "ASMR | Can't Sleep? Sagiri's Deep Pillow Rubbing 💤 Brain Melting Tingles 🎀 和泉紗霧 寝落ち (No Talking)",
+      "channel": "Velvet Butterfly ASMR",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "dqFwjQZX63Y",
+      "title": "[ASMR] 3dio 숲 속의 아이가 들려주는 자연소리🌿힐링",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "7AqBDL_-2dQ",
+      "title": "[3dio ASMR] 피부고민 싸악🧴1인 스킨클리닉 롤플레잉/ 버블마사지",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "B7r99Bttcrk",
+      "title": "[첫 ASMR이라 이것저것 도전!] 비서 롤플레잉🖋/오피스 상황극 Secretary Roleplay [first try ASMR ]",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "NCuTmVXSPeo",
+      "title": "[ASMR] 까칠하지만 확실한 토익학원 1타강사 📚🖋롤플레잉 p4",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "mlR_2RtJFLw",
+      "title": "ASMR Session (mlR_2RtJFLw)",
+      "channel": "ASMR Creator",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "N1n9ii98WpM",
+      "title": "[타스캠 ASMR] 말이 많은 선물포장가게🎁 롤플레잉/ 포장지소리",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "1gVnf28GhI0",
+      "title": "ENG[3DIO]  메이드의 귀청소 ASMR🧺🧹/ 귓바람/촉촉젤 /",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "pml62rgEeTY",
+      "title": "변수를 예상치 못 한 휴양지 ASMR 🏝",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "_UxlwzCrVag",
+      "title": "[영어버전!ENG VER] TASCAM ASMR🔮💜/ whispering/ Good night 🌙",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Whispering",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "V9K9ZPlbWU4",
+      "title": "[Tascam ASMR] 명아가 재워줄게 인누왕 💤🥱😴",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "NUMaAexd1kc",
+      "title": "[타스캠 ASMR] 같이 공부하면 망(?)하는 썸녀 독서실📚 롤플레잉/속삭임",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "rIwRBtpZdzs",
+      "title": "[ASMR] 잔잔한 일본 전통 녹차 카페🍃🍵 롤플레잉ㅣ 토킹",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "gO9l733m0FI",
+      "title": "[ASMR] Your Korean GF helps you Meditate! English ver. 🧘🏻💨마음이 복잡할때 명상해요 영어버전!",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "DmN_PYQOqKw",
+      "title": "[위스퍼 ASMR] 따라하다보면 잠들어버리는 스트레스 케어 명상 l 심호흡 ㅣ🧘🏻‍♀️🌬",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "5q8PBbVMzME",
+      "title": "[Tascam ASMR] 야심한 새벽 호텔 🏩하우스키핑 ASMR 롤플레잉",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "wWNw-nHQ26o",
+      "title": "[ASMR] 🃏 보드게임카페 알바가 추천해주는 보드게임ㅣ토킹ㅣ롤플레잉 ♣️♦️",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "ct6IK0moPp8",
+      "title": "[ASMR] 10만팔 감사합니다! 🎉 소근소근 위스퍼링 QnA 한국어버전",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "VcO3Bf8Goaw",
+      "title": "[3DIO] 방송이 막 끝난 여캠 명아츄의 ASMR 👾 ㅣ다양한 방송도구들 l 입소리",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "SlB9i0jTqEw",
+      "title": "[ASMR] 인누와방🧖🏻 집에서 남사친 화장시켜주기 롤플레잉🪞ㅣ말소리",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "_tEFHC7SXCY",
+      "title": "[ASMR] My first English QnA 💕ㅣThank you for sliver button! 🙌🏻🥳",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "ylSbX8ty5QI",
+      "title": "[치과 ASMR] 나른하지만 이빨은 장담 못 해요🦷🪥ㅣKorean Dental ClinicㅣTakingl",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "kA_JakYLypg",
+      "title": "[ASMR] 띵아랑 같이 공부해요! 📚✏️ㅣ백색소음ㅣStudy with your Korean GF 📖",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "M5BqftPTQHg",
+      "title": "[ASMR] 커피샵 바리스타☕️ 롤플레잉ㅣ토킹ㅣ🤎",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "eQe56HhHaDs",
+      "title": "[할로윈ASMR] 악마와 거래하시겠습니까? 🎚️🩸would you trade with devil? 😈",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "N1m1lbMIEBA",
+      "title": "[ASMR] 야간 전담 간호사가 케어해드려요🏥💉l 토킹ㅣ롤플레잉",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "sjRNwSNMuqg",
+      "title": "[ASMR] PT상담 🏋🏻‍♀️회원님~ 저랑 같이 운동하셔야죠 ㅣ롤플레잉 ㅣ토킹ㅣ로데마이크",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "gfCmdxG0SW4",
+      "title": "[ASMR] 비행기 일등석✈️띵아 승무원이 도와드리겠습니다~ㅣ토킹ㅣ롤플레잉",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "1Yp1jf8CjSA",
+      "title": "[ASMR] 1인 바버샵 면도 도와드릴게요 🪒👨🏻ㅣ토킹ㅣ롤플레잉 ㅣ",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "VlFljJbFRXM",
+      "title": "[ASMR] 당신은 아이돌! 인이어 제작소 🎧💜l 롤플레잉ㅣ로데",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "NK7dyp9uvsQ",
+      "title": "[ASMR]🧟‍♂️좀비에게 물린 당신..인간실험 대상자입니다 🧪👩🏻‍🔬",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "3_qcxnU8S3s",
+      "title": "[ASMR] 피부과에서 받는 여드름 진정 케어 🏥 ㅣ롤 플레잉",
+      "channel": "명아츄 ASMR Irene ",
+      "category": "Tapping",
+      "lang": "kr",
+      "duration": "medium"
+    },
+    {
+      "id": "XNXSCA6BmZI",
+      "title": "KU100 ASMR 𑣲𝄞 gyaru brushes your hair until you fall asleep 💤🩷",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "Ez1g_nDOFeU",
+      "title": "ASMR💤Why Does EVERYTHING Sound So Good?! 😳(slime + crunchy sounds)",
+      "channel": "daph ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "PZUFdc1Mw_0",
+      "title": "KU100 ASMR ᶻ 𝗓 𐰁 head scratches? yes. ( ear cupping, kisses & pats)",
+      "channel": "daph ASMR",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "K5bXkO6Kd-g",
+      "title": "KU100 ASMR 😴 maomao gives brain melting oil massage (no talking)",
+      "channel": "daph ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "cHxCmVlC5KY",
+      "title": "KU100 ASMR .₊⊹ yamada is here to clean your ears & pamper you💕(DEEP ear cleaning)",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "oOgs-IxoctU",
+      "title": "ASMR .🎧⋆ Tascam Sounds + 2B Bunny Outfit = Ultimate Relaxation",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "RdqEVRpUMmY",
+      "title": "3DIO ASMR 😵‍💫 Sylveon oil massage, tingles so strong you can't think (no talking)",
+      "channel": "daph ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "8Pn7yn4mZcM",
+      "title": "ASMR RP 𑣲𝄞 Your Girlfriend Forces You to Stop Playing League and Sleep roleplay 💞 (kisses + licks)",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "Z4CVuAGsSmo",
+      "title": "The weirdest ASMR triggers I've ever recorded 🫪",
+      "channel": "daph ASMR",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "rgUowHlemH4",
+      "title": "ASMR RP ─ .✦  Yor Forger gently whispers that you're a good boy 💤💗 (Relaxation + Sleep)",
+      "channel": "daph ASMR",
+      "category": "Whispering",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "8CvfHQWwylE",
+      "title": "ASMR ─ .✦ Warmth & affirmations from your Christmas Elf ❄️💗 (blizzard & fire sounds)",
+      "channel": "daph ASMR",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "XYURsujZ-Eg",
+      "title": "ASMR 𑣲𝄞 Frieren gives you 100 Kisses (Close-up Mouth Sounds) 💋",
+      "channel": "daph ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "fWK1kYnkbcI",
+      "title": "3DIO ASMR 𑣲𝄞 Gyaru Writes & Cuts Paper Until You Fall Asleep 😴",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "9DawQoiJ3pI",
+      "title": "ASMR 𓏲 ๋࣭ ࣪ ˖🎐 BRAIN MELTING ASMR ᶻ 𝗓 𐰁 (Mouth sounds)",
+      "channel": "daph ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "apj8ZM6XKCY",
+      "title": "3DIO ASMR .✦ ݁˖The Most Tingly Elf Lotion Massage You’ll Ever Get .𖥔 🧝🏻‍♀️ ݁ ˖🎄 ̟ !!",
+      "channel": "daph ASMR",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "KcKQugfwYpk",
+      "title": "ASMR | Frieren’s Cozy Slime Sounds For Tingly Sleep ☁️",
+      "channel": "daph ASMR",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "hGQD5p34SCs",
+      "title": "【ASMR】ねっばねばスライム💓【音フェチ/ハンドガム/メイド服/slime/Binaural Recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "y3mzPjKTUTg",
+      "title": "【ASMR】お酒飲んだらドキドキしてきた...💓【心音/飲酒/Heart beats】",
+      "channel": "ぽにょ皇子official",
+      "category": "Eating",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "n2oez1Itz6g",
+      "title": "【ASMR】好きなお菓子食べる【咀嚼音/Mokbang/Eating Sounds】",
+      "channel": "ぽにょ皇子official",
+      "category": "Eating",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "3AxGuaO_JbQ",
+      "title": "【ASMR】一緒に一服しよ？💓【タバコ/smoking/環境音/囁き/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "zMRw6O5k2u0",
+      "title": "【ASMR】100の質問に答えてみた💓【100の質問/メイド服/睡眠導入/Binaural Recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "vVlGUCc9QbI",
+      "title": "【ASMR】キャリアウーマンのひたすらタイピング💻✨30分【タイピング/音フェチ/No talking】",
+      "channel": "ぽにょ皇子official",
+      "category": "No Talking",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "1gPdswIbPLg",
+      "title": "【ASMR】プレミアムう○い棒食べる😋💓【eating sound/音フェチ/咀嚼音/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Eating",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "f2Rr_J5OozA",
+      "title": "【ASMR】年上お姉さんと添い寝💓【実写/ロールプレイ/睡眠導入/囁き/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "SqMQCCY5WWA",
+      "title": "【ASMR】サキュバスが沢山吸う動画😈💓【シーシャ/囁き/息吹きかけ/Vapengin】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "9N-rlkGGQR4",
+      "title": "【ASMR】現役JKのバッグの中身紹介🏫✨【エイプリルフール/April fool/音フェチ/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "dzm13T1nXZE",
+      "title": "【ASMR】夏休み中にお姉ちゃんが帰ってきた！☀️【シーシャ/囁き/ロールプレイ/息吹きかけ/夏休み/環境音/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "5YG2hsqGNIg",
+      "title": "【ASMR】貴方専属のナースさん💉💓【コスプレ/ロールプレイ/ナース/囁き/睡眠導入/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "T_tsDBKooBE",
+      "title": "【ASMR】デレデレ彼女と添い寝💕【実写/ロールプレイ/睡眠導入/囁き/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "RBwlF2cXkKk",
+      "title": "【ASMR】いい子にしてた？🧑‍🎄🎄💕【実写/ロールプレイ/睡眠導入/binaural recording】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "KpltMYKkNqk",
+      "title": "【ASMR】サキュバスが耳責めします👿💖【囁き/息吹きかけ】",
+      "channel": "ぽにょ皇子official",
+      "category": "Tapping",
+      "lang": "jp",
+      "duration": "medium"
+    },
+    {
+      "id": "M53x49t-1z4",
+      "title": "ASMR intense ear & hand massage with oil / breathing / kisses (no talking)",
+      "channel": "Castaway ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "2TVe9aFPYgw",
+      "title": "ASMR ear massage with oil / breathing & soft whisper sounds",
+      "channel": "Castaway ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "dHUge0FDyRM",
+      "title": "ASMR ear & hand massage with gel / breathing / kisses (no talking)",
+      "channel": "Castaway ASMR",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "0Sbs5GK08qU",
+      "title": "ASMR  Relaxing Ear Massage with Lotion  / Kisses / Tapping",
+      "channel": "Castaway ASMR",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "QGLSfD0baiE",
+      "title": "Sylveon ASMR ear massage with gel / no talking",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "nGT3A4FtDL4",
+      "title": "ASMR Tingly Foam Sounds & Ear Massage (No Talking)",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "xIueHQh5g94",
+      "title": "Espeon ASMR ear massage with oil / no talking",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "mczL9jg_0Ds",
+      "title": "Sailor Moon ASMR Ear Massage (No Talking) 🌙✨",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "48zYTL9HydY",
+      "title": "ASMR Ear Massage & Deep Ear Cleaning / No Talking",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "Vmuy_aj2STw",
+      "title": "ASMR Gloves Ear Massage (No Talking) 🖤",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "90r2mAFJqoI",
+      "title": "ASMR Satisfying Ear Massage (No Talking)",
+      "channel": "Castaway ASMR",
+      "category": "No Talking",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "ptMkOtutJeA",
+      "title": "ASMR | \"Rest. Obey. Recover.\" — Makima Takes Care of You (Chainsaw Man)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "g_kTllWPfvA",
+      "title": "[ASMR] Falling Asleep... Then Emilia Pranks Your Face with Makeup 💄",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "JtLVXstBeYk",
+      "title": "ASMR | \"Sit. Obey. Sleep.\" — A Night Under Makima's Control (Chainsaw Man)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "eGFFDoP_ycY",
+      "title": "Emilia Helps You Sleep 💜 Ear Cleaning, Whispering & Relaxing Sounds | Anime ASMR",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Whispering",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "hugXYdQOLME",
+      "title": "[ASMR] Daki Fixes You Up Before She Eats You 🩸",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "JukKxv-AjQo",
+      "title": "ASMR | A Demon's Medical Exam... Before She Eats You (Daki, Demon Slayer",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "hL6O_WRXIa0",
+      "title": "ASMR | “Fwoosh. Fwish. Got It?” — Shoko Heals You (Jujutsu Kaisen)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "eZEjjtPpqiE",
+      "title": "ASMR | “Again Today?” — Reze Teaches You Until You Fall Asleep (Chainsaw Man)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "sn4n5Sn_Bxc",
+      "title": "ASMR | \"Don't lie to me. The chain will know.\" — Captured & Interrogated by Kurapika",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "NQQmIUCLvt8",
+      "title": "\"Just Sleep Here Tonight~\" Drunk Himeno Cuddles You to Sleep｜Chainsaw Man ASMR",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "jGe186JTiuI",
+      "title": "ASMR | \"How Cute.\" — Obeying Kaguya Shinomiya, Level by Level (Kaguya-sama: Love Is War)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "OrjYhcwsJoc",
+      "title": "ASMR | “Breathe. Relax. Receive.” — Akane Learned Reiki Just for You (Oshi no Ko)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "HMCAUzPEDh4",
+      "title": "ASMR | Senpai Takes Care of You in the Nurse’s Office — Chinatsu Kano (Blue Box) Roleplay",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "rCETbqXDokg",
+      "title": "ASMR | “Just Us. Tonight.” — A Halloween Night Alone with Akane Kurokawa (Oshi no Ko)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "ejOLTP9RSnE",
+      "title": "ASMR | Reze Does Your Makeup Before a Dangerous Mission (Chainsaw Man Roleplay)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Tapping",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "Xv6Arqss05E",
+      "title": "ASMR | \"It's okay. Trust me.\" — Mikasa Treats You After Your Titan Shift (Attack on Titan)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Eating",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "omEzDGBEy3I",
+      "title": "ASMR | \"Cursed? Relax. Try This Spell.\" — Frieren Sells You Magic Instead (Beyond Journey's End)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
+      "lang": "en",
+      "duration": "medium"
+    },
+    {
+      "id": "s_9GO3AcSo4",
+      "title": "ASMR | Whoever Falls Asleep First Loses — Kaguya's Ear Cleaning Battle (Kaguya-sama: Love Is War)",
+      "channel": "HimitsuASMR | 秘密",
+      "category": "Sleep",
       "lang": "en",
       "duration": "medium"
     }
